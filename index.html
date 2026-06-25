@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第13弾 超ニッチ製造・品質資格クイズ</title>
+  <meta name="description" content="振動診断技術者、トライボロジー技術者、非破壊試験技術者、溶接管理技術者、QC検定など超ニッチ製造・品質資格の無料クイズサイト。180問から50問をランダム出題。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ad-side ad-left">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8398161859137802" crossorigin="anonymous"></script>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8398161859137802" data-ad-slot="5599163841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <p class="badge">第13弾</p>
+      <h1>超ニッチ製造・品質資格クイズ</h1>
+      <p>10資格・全180問から50問をランダム出題。回答後は自動で次の問題へ進みます。</p>
+      <button id="homeBtn" class="home-btn">ホームへ戻る</button>
+    </header>
+
+    <section id="menu" class="card">
+      <h2>資格を選択</h2>
+      <div id="examButtons" class="exam-grid"></div>
+    </section>
+
+    <section id="quiz" class="card hidden">
+      <div class="quiz-top"><span id="examTitle"></span><span id="progress"></span></div>
+      <div class="bar"><div id="barFill"></div></div>
+      <h2 id="question"></h2>
+      <div id="choices" class="choices"></div>
+      <div id="result" class="result"></div>
+      <button id="backBtn" class="secondary">資格選択へ戻る</button>
+    </section>
+
+    <section id="score" class="card hidden">
+      <h2>結果</h2><p id="scoreText"></p>
+      <button id="retryBtn">もう一度挑戦</button>
+      <button id="menuBtn" class="secondary">資格選択へ戻る</button>
+    </section>
+  </main>
+
+  <div class="ad-side ad-right">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8398161859137802" crossorigin="anonymous"></script>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8398161859137802" data-ad-slot="5599163841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <script src="data/vibration-diagnosis.js"></script>
+  <script src="data/tribology-engineer.js"></script>
+  <script src="data/nondestructive-testing.js"></script>
+  <script src="data/welding-engineer.js"></script>
+  <script src="data/pressure-equipment.js"></script>
+  <script src="data/qc-kentei.js"></script>
+  <script src="data/reliability-engineer.js"></script>
+  <script src="data/machine-condition-monitor.js"></script>
+  <script src="data/heat-treatment.js"></script>
+  <script src="data/machining.js"></script>
+  <script src="script.js"></script>
+  <script src="auto-next.js"></script>
+</body>
+</html>
